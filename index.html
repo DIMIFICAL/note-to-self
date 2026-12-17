@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Note to Self is a rhythm game by DIMIFICAL.">
+  <meta name="theme-color" content="#14121c">
+  <title>Note to Self — DIMIFICAL</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #14121c;
+      --panel: #1e1a2e;
+      --ink: #ece9f6;
+      --muted: #aaa5bd;
+      --accent: #b0a1ff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 2rem 1.25rem;
+      background:
+        radial-gradient(ellipse at 50% 0%, #312658 0, transparent 55%),
+        var(--bg);
+      color: var(--ink);
+      font: 1.0625rem/1.7 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    main {
+      width: min(100%, 48rem);
+      padding: clamp(2rem, 7vw, 4.5rem);
+      border: 1px solid #39334d;
+      border-radius: 1.25rem;
+      background: color-mix(in srgb, var(--panel) 90%, transparent);
+      text-align: center;
+      box-shadow: 0 1.5rem 5rem #08070d66;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.75rem;
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.5rem, 9vw, 5rem);
+      letter-spacing: -0.06em;
+      line-height: 1.05;
+    }
+
+    .description {
+      max-width: 32rem;
+      margin: 1.25rem auto 2rem;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 3vw, 1.25rem);
+    }
+
+    .policy-link {
+      display: inline-block;
+      padding: 0.75rem 1.15rem;
+      border: 1px solid #7666c8;
+      border-radius: 0.6rem;
+      color: var(--ink);
+      font-weight: 650;
+      text-decoration: none;
+      transition: background-color 150ms ease, transform 150ms ease;
+    }
+
+    .policy-link:hover {
+      transform: translateY(-2px);
+      background: #302747;
+    }
+
+    .policy-link:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    footer {
+      margin-top: 3rem;
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">A rhythm game by DIMIFICAL</p>
+    <h1>Note to Self</h1>
+    <p class="description">A rhythm game with a level-editor and where you can upload any audio and make a level from it.</p>
+    <a class="policy-link" href="./privacy-policy/">Privacy Policy</a>
+    <footer>© 2026 DIMIFICAL</footer>
+  </main>
+</body>
+</html>
