@@ -36,7 +36,7 @@
       padding: clamp(2rem, 7vw, 4.5rem);
       border: 1px solid #39334d;
       border-radius: 1.25rem;
-      background: color-mix(in srgb, var(--panel) 90%, transparent);
+      background: var(--panel);
       text-align: center;
       box-shadow: 0 1.5rem 5rem #08070d66;
     }
@@ -64,7 +64,7 @@
       font-size: clamp(1.05rem, 3vw, 1.25rem);
     }
 
-    .policy-link {
+    .page-link {
       display: inline-block;
       padding: 0.75rem 1.15rem;
       border: 1px solid #7666c8;
@@ -75,12 +75,12 @@
       transition: background-color 150ms ease, transform 150ms ease;
     }
 
-    .policy-link:hover {
+    .page-link:hover {
       transform: translateY(-2px);
       background: #302747;
     }
 
-    .policy-link:focus-visible {
+    .page-link:focus-visible {
       outline: 3px solid var(--accent);
       outline-offset: 3px;
     }
@@ -96,8 +96,9 @@
   <main>
     <p class="eyebrow">A rhythm game by DIMIFICAL</p>
     <h1>Note to Self</h1>
-    <p class="description">A rhythm game with a level-editor and where you can upload any audio and make a level from it.</p>
-    <a class="policy-link" href="./privacy-policy/">Privacy Policy</a>
+    <p class="description">Find your rhythm, make your charts, and play your way.</p>
+    <a class="page-link" href="./privacy-policy/">Privacy Policy</a>
+    <a class="page-link" href="./terms-of-service/">Terms of Service</a>
     <footer>© 2026 DIMIFICAL</footer>
   </main>
 </body>
