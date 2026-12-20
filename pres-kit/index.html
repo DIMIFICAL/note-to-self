@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Press kit for Note to Self, an offline rhythm game by DIMIFICAL. Find game information and download official logos and wallpapers.">
+  <meta name="theme-color" content="#160a2c">
+  <title>Press Kit – Note to Self</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #10091d;
+      --panel: #1b102c;
+      --panel-raised: #24143a;
+      --ink: #fffaff;
+      --muted: #c4b8d5;
+      --line: rgba(255, 255, 255, 0.13);
+      --pink: #f000e9;
+      --blue: #2874ff;
+      --content: 72rem;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 12% 35%, rgba(161, 0, 255, 0.1), transparent 34rem),
+        var(--bg);
+      color: var(--ink);
+      font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    a { color: inherit; }
+    a:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+    .wrap { width: min(var(--content), calc(100% - 2.5rem)); margin-inline: auto; }
+    .topbar {
+      position: absolute;
+      z-index: 1;
+      inset: 0 0 auto;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    .nav {
+      min-height: 4.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+    .brand {
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      text-decoration: none;
+    }
+    .brand .first-o { color: #e74bff; }
+    .brand .second-o { color: #2874ff; }
+    .nav a:last-child {
+      color: #fff;
+      font-size: 0.9rem;
+      font-weight: 650;
+      text-decoration-color: rgba(255, 255, 255, 0.55);
+      text-underline-offset: 0.25em;
+    
+    }
+    .hero {
+      min-height: min(46rem, 92svh);
+      display: grid;
+      align-items: end;
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+      background: #210c41;
+    }
+    .hero::before, .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+    }
+    .hero::before {
+      background: url("./big%20nts%20wallpaper.png") center 43% / cover no-repeat;
+      transform: scale(1.02);
+    }
+    .hero::after {
+      background: linear-gradient(90deg, rgba(13, 5, 25, 0.77), rgba(17, 7, 35, 0.27) 72%),
+        linear-gradient(0deg, rgba(14, 6, 25, 0.8), transparent 72%);
+    }
+    .hero-content { padding-block: 9rem 5.5rem; }
+    .eyebrow {
+      margin: 0 0 0.8rem;
+      color: #f1a7ff;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 13ch;
+      margin: 0;
+      font-size: clamp(3.2rem, 9vw, 7rem);
+      line-height: 0.95;
+      letter-spacing: -0.07em;
+      text-wrap: balance;
+    }
+    .hero-copy {
+      max-width: 37rem;
+      margin: 1.4rem 0 1.8rem;
+      color: #f3eafa;
+      font-size: clamp(1.05rem, 2vw, 1.25rem);
+    }
+    .button {
+      display: inline-flex;
+      min-height: 3rem;
+      align-items: center;
+      justify-content: center;
+      padding: 0.65rem 1.15rem;
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      border-radius: 999px;
+      background: linear-gradient(110deg, #c70be9, #7136ff 55%, #176bff);
+      color: white;
+      font-weight: 750;
+      text-decoration: none;
+      box-shadow: 0 8px 28px rgba(13, 4, 33, 0.28);
+      transition: transform 160ms ease, filter 160ms ease;
+    }
+    .button:hover { transform: translateY(-2px); filter: brightness(1.12); }
+    main { padding-block: 4.5rem 5rem; }
+    section + section { margin-top: 4.75rem; }
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .section-heading h2 {
+      margin: 0;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      line-height: 1.15;
+      letter-spacing: -0.04em;
+    }
+    .section-heading p { max-width: 33rem; margin: 0; color: var(--muted); }
+    .overview {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(15rem, 0.8fr);
+      gap: 1.25rem;
+    }
+    .copy-card, .facts-card {
+      padding: clamp(1.4rem, 4vw, 2rem);
+      border: 1px solid var(--line);
+      border-radius: 1.15rem;
+      background: linear-gradient(145deg, rgba(43, 26, 66, 0.95), rgba(25, 14, 42, 0.95));
+    }
+    .copy-card h3, .facts-card h3 { margin: 0 0 0.7rem; font-size: 1.2rem; }
+    .copy-card p { margin: 0; color: var(--muted); }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin-top: 1rem;
+      padding: 0;
+      list-style: none;
+    }
+    .features li {
+      padding: 0.8rem 0.9rem;
+      border: 1px solid var(--line);
+      border-radius: 0.7rem;
+      background: rgba(255, 255, 255, 0.035);
+      color: #f2eaf8;
+      font-size: 0.94rem;
+    }
+    .features li::before { content: "✦"; margin-right: 0.5rem; color: #e650ff; }
+    .facts-card dl { margin: 0; }
+    .facts-card dl div { padding: 0.7rem 0; border-top: 1px solid var(--line); }
+    .facts-card dt { color: var(--muted); font-size: 0.82rem; }
+    .facts-card dd { margin: 0.15rem 0 0; font-weight: 700; }
+    .asset-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+    .asset {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+      background: var(--panel);
+      transition: transform 180ms ease, border-color 180ms ease;
+    }
+    .asset:hover { transform: translateY(-3px); border-color: rgba(236, 114, 255, 0.6); }
+    .asset-preview {
+      display: grid;
+      aspect-ratio: 16 / 10;
+      place-items: center;
+      overflow: hidden;
+      background-color: #27133b;
+      background-image: radial-gradient(ellipse at 30% 35%, #68319c, transparent 70%);
+    }
+    .asset-preview.checker {
+      background-color: #f7f4fa;
+      background-image: linear-gradient(45deg, #e5dfeb 25%, transparent 25%),
+        linear-gradient(-45deg, #e5dfeb 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #e5dfeb 75%),
+        linear-gradient(-45deg, transparent 75%, #e5dfeb 75%);
+      background-size: 1.25rem 1.25rem;
+      background-position: 0 0, 0 0.625rem, 0.625rem -0.625rem, -0.625rem 0;
+    }
+    .asset-preview img { width: 100%; height: 100%; object-fit: cover; }
+    .asset-preview.checker img { width: 80%; height: 80%; object-fit: contain; }
+    .asset-details { padding: 1rem 1rem 1.1rem; }
+    .asset-details h3 { margin: 0; font-size: 1rem; }
+    .asset-details p { min-height: 1.5em; margin: 0.25rem 0 0.8rem; color: var(--muted); font-size: 0.85rem; }
+    .download {
+      color: #edb7ff;
+      font-size: 0.9rem;
+      font-weight: 750;
+      text-underline-offset: 0.2em;
+    }
+    footer {
+      padding-block: 1.5rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+    @media (max-width: 760px) {
+      .hero { min-height: 39rem; }
+      .hero::before { background-position: 53% center; }
+      .overview { grid-template-columns: 1fr; }
+      .asset-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .section-heading { align-items: start; flex-direction: column; }
+    }
+    @media (max-width: 480px) {
+      .wrap { width: min(var(--content), calc(100% - 1.5rem)); }
+      .hero { min-height: 35rem; }
+      .hero-content { padding-block: 8rem 3.5rem; }
+      .asset-grid { grid-template-columns: 1fr; }
+      .asset-preview { aspect-ratio: 16 / 9; }
+      .features { grid-template-columns: 1fr; }
+      section + section { margin-top: 3.5rem; }
+      main { padding-block: 3rem 3.5rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="topbar">
+      <nav class="nav wrap" aria-label="Main navigation">
+        <a class="brand" href="https://dimifical.github.io/note-to-self/">N<span class="first-o">O</span>TE T<span class="second-o">O</span> SELF</a>
+        <a href="#assets">Download press assets</a>
+      </nav>
+    </div>
+    <div class="hero-content wrap" id="top">
+      <p class="eyebrow">Official press kit</p>
+      <h1>Note to Self</h1>
+      <p class="hero-copy">An offline rhythm game by DIMIFICAL. Upload any audio, chart it, edit the level, and share and play with friends.</p>
+      <a class="button" href="#assets">Explore the assets <span aria-hidden="true">&nbsp;↓</span></a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section aria-labelledby="about-title">
+      <div class="section-heading">
+        <h2 id="about-title">About this Press Kit</h2>
+        <p>A helpful kit for creators and anyone sharing Note to Self.</p>
+      </div>
+      <div class="overview">
+        <div class="copy-card">
+          <h3>Game Overview</h3>
+          <p>Note to Self is an offline rhythm game where you can load your own audio, build charts in the map creator, and customize particle effects. Your levels  can be saved as shareable <code>.dimi</code> files.</p>
+          <ul class="features">
+            <li>Play and create levels with audio you choose</li>
+            <li>Crazy level customization</li>
+            <li><code>.dimi</code> files are all you need to download to be able to play a level. No need to look on the internet to find the correct song</li>
+            <li>Save and share and play</li>
+          </ul>
+        </div>
+        <aside class="facts-card" aria-label="Game facts">
+          <h3>Simplified Game Info</h3>
+          <dl>
+            <div><dt>Title</dt><dd>Note to Self</dd></div>
+            <div><dt>Developer</dt><dd>DIMIFICAL</dd></div>
+            <div><dt>Genre</dt><dd>Rhythm</dd></div>
+            <div><dt>Play style</dt><dd>Offline</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="assets" aria-labelledby="assets-title">
+      <div class="section-heading">
+        <h2 id="assets-title">Press assets</h2>
+        <p>Official artwork and logos. Select “Download PNG” to save an individual image.</p>
+      </div>
+      <div class="asset-grid">
+        <article class="asset">
+          <div class="asset-preview"><img src="./big%20nts%20wallpaper.png" alt="Note to Self logo on a colorful, glowing background" loading="lazy"></div>
+          <div class="asset-details">
+            <h3>Big wallpaper</h3>
+            <p>Landscape logo wallpaper</p>
+            <a class="download" href="./big%20nts%20wallpaper.png" download="big nts wallpaper.png">Download PNG</a>
+          </div>
+        </article>
+        <article class="asset">
+          <div class="asset-preview"><img src="./small%20nts%20wallpaper.png" alt="Compact Note to Self wallpaper" loading="lazy"></div>
+          <div class="asset-details">
+            <h3>Small wallpaper</h3>
+            <p>Landscape logo wallpaper</p>
+            <a class="download" href="./small%20nts%20wallpaper.png" download="small nts wallpaper.png">Download PNG</a>
+          </div>
+        </article>
+        <article class="asset">
+          <div class="asset-preview"><img src="./bigLogo%20with%20bg.png" alt="Large heartbeat logo on a colorful background" loading="lazy"></div>
+          <div class="asset-details">
+            <h3>Big simplified logo</h3>
+            <p>Square logo with background</p>
+            <a class="download" href="./bigLogo%20with%20bg.png" download="bigLogo with bg.png">Download PNG</a>
+          </div>
+        </article>
+        <article class="asset">
+          <div class="asset-preview"><img src="./smallLogo%20with%20bg.png" alt="Compact heartbeat logo on a colorful background" loading="lazy"></div>
+          <div class="asset-details">
+            <h3>Small simplified logo</h3>
+            <p>Square logo with background</p>
+            <a class="download" href="./smallLogo%20with%20bg.png" download="smallLogo with bg.png">Download PNG</a>
+          </div>
+        </article>
+        <article class="asset">
+          <div class="asset-preview checker"><img src="./TRANSPARENTlogo.png" alt="Heartbeat mark logo with transparent background" loading="lazy"></div>
+          <div class="asset-details">
+            <h3>Transparent simplified logo</h3>
+
+            <a class="download" href="./TRANSPARENTlogo.png" download="TRANSPARENTlogo.png">Download PNG</a>
+          </div>
+        </article>
+        <article class="asset">
+          <div class="asset-preview checker"><img src="./TRANSPARENTshortenedLogo.png" alt="Wide heartbeat mark with transparent background" loading="lazy"></div>
+          <div class="asset-details">
+            <h3>Transparent shortened logo</h3>
+
+            <a class="download" href="./TRANSPARENTshortenedLogo.png" download="TRANSPARENTshortenedLogo.png">Download PNG</a>
+          </div>
+        </article>
+        <article class="asset">
+          <div class="asset-preview checker"><img src="./TRANSPARENTgametitle.png" alt="Note to Self game title logo with transparent background" loading="lazy"></div>
+          <div class="asset-details">
+            <h3>Transparent game title logo</h3>
+            <a class="download" href="./TRANSPARENTgametitle.png" download="TRANSPARENTgametitle.png">Download PNG</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Note to Self · A rhythm game by DIMIFICAL</div>
+    <div>© 2026 DIMIFICAL. All rights reserved.</div>
+  </footer>
+</body>
+</html>
