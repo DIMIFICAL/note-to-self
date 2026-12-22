@@ -24,11 +24,20 @@
       display: grid;
       place-items: center;
       padding: 2rem 1.25rem;
-      background:
-        radial-gradient(ellipse at 50% 0%, #312658 0, transparent 55%),
-        var(--bg);
+      background: #14121c;
       color: var(--ink);
       font: 1.0625rem/1.7 system-ui, -apple-system, "Segoe UI", sans-serif;
+      isolation: isolate;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(rgba(20, 18, 28, 0.42), rgba(20, 18, 28, 0.42)),
+        url("./note%20to%20self/smallLogo%20with%20bg.png") center / cover no-repeat;
     }
 
     main {
@@ -100,6 +109,8 @@
     <a class="page-link" href="./privacy-policy/">Privacy Policy</a>
     <a class="page-link" href="./terms-of-service/">Terms of Service</a>
     <a class="page-link" href="./press-kit/">Press Kit</a>
+    <a class="page-link" href="https://youtu.be/N-gNA_w9KLk">Trailer</a>
+    <a class="page-link" href="./game">Play the Game!</a>
     <footer>© 2026 DIMIFICAL</footer>
   </main>
 </body>
