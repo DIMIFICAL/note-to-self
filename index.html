@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Note to Self is a rhythm game by DIMIFICAL.">
   <meta name="theme-color" content="#14121c">
-  <title>Note to Self — DIMIFICAL</title>
+  <link rel="icon" type="image/png" href="./TRANSPARENTlogosmaller.png">
+  <title>Note to Self - DIMIFICAL</title>
   <style>
     :root {
       color-scheme: dark;
@@ -30,14 +31,22 @@
       isolation: isolate;
     }
 
-    body::before {
-      content: "";
+    .page-background,
+    .background-overlay {
       position: fixed;
       inset: 0;
       z-index: -1;
-      background:
-        linear-gradient(rgba(20, 18, 28, 0.42), rgba(20, 18, 28, 0.42)),
-        url("./note%20to%20self/smallLogo%20with%20bg.png") center / cover no-repeat;
+      width: 100%;
+      height: 100%;
+    }
+
+    .page-background {
+      object-fit: cover;
+      opacity: 0.58;
+    }
+
+    .background-overlay {
+      background: rgba(20, 18, 28, 0.42);
     }
 
     main {
@@ -102,6 +111,8 @@
   </style>
 </head>
 <body>
+  <img class="page-background" src="./smallLogo%20with%20bg.png" alt="" aria-hidden="true">
+  <div class="background-overlay" aria-hidden="true"></div>
   <main>
     <p class="eyebrow">A rhythm game by DIMIFICAL</p>
     <h1>Note to Self</h1>
